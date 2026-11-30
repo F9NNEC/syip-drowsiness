@@ -1,13 +1,21 @@
+// ==============================================================================
+//  Sistem Pemantauan Keselamatan Pengendara Mobil Berbasis Integrasi Kamera Dasbor dan Gelang Pintar
+//  Modul: Perangkat Gelang Pintar (Smart Wearable Device)
+//  Hak Cipta (c) 2026 Melvin Jones Lamhot Sinaga, Aditya Tri Andriyansyah, M. Nur Romadhon,
+//  Syifa Azzahrah, Ardi Bagus Wiranata (Tim Sriwijaya Young Innovators Program 2026 - Universitas Sriwijaya)
+//  Dilisensikan di bawah MIT License (lihat file LICENSE untuk detail).
+// ==============================================================================
+
 #include <HardwareSerial.h>
 #include <TinyGPSPlus.h>
 #include <WiFi.h>
 #include <esp_now.h>
 
 struct SendData {
-  int32_t heartRate;  // BPM (0 = belum ada hasil)
-  int32_t spo2;       // SpO2 % (0 = belum ada hasil)
-  int32_t pause;      // 1 = Pause aktif, 0 = tidak (level, tetap 1 selama tombol toggle aktif)
-  int32_t calibrate;  // 1 selama ~1 detik setelah tombol Calibrate ditekan, lalu 0
+  int32_t heartRate;
+  int32_t spo2;  
+  int32_t pause;      
+  int32_t calibrate;  
 };
 
 #define BUZZER_PIN 23
@@ -23,7 +31,7 @@ const unsigned long HOST_TIMEOUT = 5000;
 const int HOST_HEARTBEAT_SIGNAL = 6;
 
 unsigned long lastDisplayTime = 0;
-const unsigned long DISPLAY_INTERVAL = 1000;  // sesuaikan dengan kodemu
+const unsigned long DISPLAY_INTERVAL = 1000;
 
 bool paused = false;
 bool calibrationRunning = false;

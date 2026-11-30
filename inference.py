@@ -1,3 +1,15 @@
+# ==============================================================================
+#  Sistem Pemantauan Keselamatan Pengendara Mobil Berbasis Integrasi Kamera Dasbor dan Gelang Pintar
+#  Hak Cipta (c) 2026 Melvin Jones Lamhot Sinaga, Aditya Tri Andriyansyah, M. Nur Romadhon,
+#  Syifa Azzahrah, Ardi Bagus Wiranata (Tim Sriwijaya Young Innovators Program 2026 - Universitas Sriwijaya)
+#  Dilisensikan di bawah MIT License (lihat file LICENSE untuk detail).
+#
+#  ATRIBUSI OPEN SOURCE (THIRD-PARTY NOTICE):
+#  Modul deteksi kantuk (drowsiness detection) pada file ini merupakan hasil adaptasi dan modifikasi
+#  dari kode sumber terbuka "Drowsiness-Detection-Mediapipe" yang dibuat oleh Samradh Agarwal & Abhishek Tandon
+#  (GitHub: https://github.com/Tandon-A/Drowsiness-Detection-Mediapipe) di bawah ketentuan MIT License.
+# ==============================================================================
+
 import cv2
 import mediapipe as mp
 import math

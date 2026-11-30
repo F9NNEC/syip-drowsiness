@@ -1,3 +1,10 @@
+# ==============================================================================
+#  Sistem Pemantauan Keselamatan Pengendara Mobil Berbasis Integrasi Kamera Dasbor dan Gelang Pintar
+#  Hak Cipta (c) 2026 Melvin Jones Lamhot Sinaga, Aditya Tri Andriyansyah, M. Nur Romadhon,
+#  Syifa Azzahrah, Ardi Bagus Wiranata (Tim Sriwijaya Young Innovators Program 2026 - Universitas Sriwijaya)
+#  Dilisensikan di bawah MIT License (lihat file LICENSE untuk detail).
+# ==============================================================================
+
 import serial
 import logging
 import threading
